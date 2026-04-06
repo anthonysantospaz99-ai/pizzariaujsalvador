@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria Unijorge</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PIZZARIA UNIJORGE</h1>
+    </header>
+     <nav class="nav navbar justify-content-center gap-1">
+         <div class"nav align-self-start">
+             <a class="nav-link" href="#">Início</a>
+             <a class="nav-link" href="#">Cardápio</a>
+             <a class="nav-link" href="#">Sobre</a>
+             <a class="nav-link" href="#">Contato</a>
+         </div>
+     </nav>
+
+
+        <section class="introdução">
+             <h2><b>Bem-vindo à Pizzaria Unijorge!</b></h2>
+
+                 <div class="nossa-história">
+                     <p> Somos uma pizzaria localizada em Salvador, especializada em oferecer uma experiência gastronômica única e
+                     deliciosa. Nossa missão é proporcionar aos nossos clientes as melhores pizzas, preparadas com ingredientes
+                     frescos e de alta qualidade, combinando sabores tradicionais e inovadores.Aqui você encontrará as melhores e
+                     variadas pizzas de salvador junto a acompanhamentos e sobremesas.</p>
+                     <br>
+                     <img class="img-2" src="hss-kitchen-workers-768x486.webp" alt="grupo de pizzaiolos" width="400px" height="250px">
+                     <p class="S2010"> 2010.Salvador-BA</p>
+                </div>
+
+        </section>
+<section class="formulário">
+    <div id="cadastro">
+    <h2>Faça seu cadastro 🍕</h2>
+
+    <input type="text" id="nome" placeholder="Seu nome">
+    <input type="email" id="email" placeholder="Seu email">
+    <input type="tel" id="telefone" placeholder="Seu telefone">
+
+    <button onclick="entrar()">Entrar</button>
+</div>
+</section>
+<nav class="conteudo-principal">
+<!-- PIZZAS -->
+<section class="cardapio-pizza">
+
+        <h3>PIZZAS</h3>
+        
+            <div class="grid grid-columns-1">
+                 <div class="card-item-1">
+                      <img class="foto-pizzas" src="Pizza de calabresa artesanal deliciosa.png" alt="Calabresa" width="280" height="200">
+                         <div class="card-info">
+                         <h4>Calabresa</h4>
+                         <p>Molho de tomate, calabresa fatiada, cebola e orégano.</p>
+                         <span class="preco">R$ 45,00</span>
+                         </div>
+                 </div>
+        <div class="card-item-2">
+            <img class="foto-pizzas" src="Pizza Margherita artesanal com vinho.png" alt="Margherita" width="280" height="200">
+            <div class="card-info">
+                <h4>Margherita</h4>
+                <p>Molho de tomate, mussarela, tomate e manjericão.</p>
+                <span class="preco">R$ 40,00</span>
+            </div>
+        </div>
+
+        <div class="card-item-3">
+            <img class="foto-pizzas" src="Pizza de frango com Catupiry.png" alt="Frango com Catupiry" width="280" height="200">
+            <div class="card-info">
+                <h4>Frango com Catupiry</h4>
+                <p>Molho de tomate, frango desfiado, catupiry e milho.</p>
+                <span class="preco">R$ 50,00</span>
+            </div>
+        </div>
+
+        <div class="card-item-4">
+            <img class="foto-pizzas" src="Pizza portuguesa recém-saída do forno.png" alt="Portuguesa" width="280" height="200">
+            <div class="card-info">
+                <h4>Portuguesa</h4>
+                <p>Molho de tomate, presunto, mussarela, ovo, cebola e azeitona.</p>
+                <span class="preco">R$ 55,00</span>
+            </div>
+        </div>
+
+        <div class="card-item-5">
+            <img class="foto-pizzas" src="Pizza quattro formaggi com crosta dourada.png" alt="Quatro Queijos" width="280" height="200">
+            <div class="card-info">
+                <h4>Quatro Queijos</h4>
+                <p>Molho de tomate, mussarela, parmesão, gorgonzola e catupiry.</p>
+                <span class="preco">R$ 59,99</span>
+            </div>
+        </div>
+        <div class="card-item-5">
+            <img class="foto-pizzas" src="Pizza_de_Peperone.png" alt="Quatro Queijos" width="280" height="200">
+            <div class="card-info">
+                <h4>Pepperoni</h4>
+                <p>Molho de tomate, mussarela, parmesão e Pepperoni.</p>
+                <span class="preco">R$ 59,99</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BEBIDAS -->
+<section class="cardapio-bebida">
+
+    <h3>BEBIDAS</h3>
+
+    <div class="grid grid-columns-2">
+        <div class="card-item-6">
+            <img class="foto-bebidas" src="Lata de Pepsi sobre tábua de madeira.png" alt="Coca-Cola" width="280" height="200">
+            <div class="card-info">
+                <h4>Coca-Cola</h4>
+                <p>350ml</p>
+                <span class="preco">R$ 8,00</span>
+            </div>
+        </div>
+        <div class="card-item-7">
+            <img class="foto-bebidas" src="Guaraná Antarctica sobre tábua de madeira.png" alt="Guaraná" width="280" height="200">
+            <div class="card-info">
+                <h4>Guaraná</h4>
+                <p>350ml</p>
+                <span class="preco">R$ 8,00</span>
+            </div>
+        </div>
+
+        <div class="card-item-8">
+            <img class="foto-bebidas" src="Água mineral fresca em close-up.png" alt="Água Mineral" width="280" height="200">
+            <div class="card-info">
+                <h4>Água Mineral</h4>
+                <p>500ml</p>
+                <span class="preco">R$ 5,00</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SOBREMESAS -->
+<section class="cardapio-sobremesa">
+    <h3>SOBREMESAS</h3>
+    <div class="grid grid-columns-3">
+
+        <div class="card-item-9">
+            <img class="foto-sobremesas" src="tiramisu.jpg" alt="Tiramisu" width="280" height="200">
+            <div class="card-info">
+                <h4>Tiramisu</h4>
+                <p>Porção individual</p>
+                <span class="preco">R$ 15,00</span>
+            </div>
+        </div>
+
+        <div class="card-item-10">
+            <img class="foto-sobremesas" src="Pudim de leite condensado com caramelo.png" alt="Pudim" width="280" height="200">
+            <div class="card-info">
+                <h4>Pudim</h4>
+                <p>Porção individual</p>
+                <span class="preco">R$ 12,00</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACOMPANHAMENTOS -->
+<section class="cardapio-acompanhamento">
+    
+    <h3>ACOMPANHAMENTOS</h3>
+    <div class="grid grid-columns-4">
+
+        <div class="card-item-11">
+            <img class="foto-acompanhamentos" src="Batata frita dourada com ketchup.png" alt="Batata Frita" width="280" height="200">
+            <div class="card-info">
+                <h4>Batata Frita</h4>
+                <p>Porção</p>
+                <span class="preco">R$ 10,00</span>
+            </div>
+        </div>
+
+        <div class="card-item-11">
+            <img class="foto-acompanhamentos" src="Pao_de_alho.jfif" alt="Batata Frita" width="280" height="200">
+            <div class="card-info">
+                <h4>Pão de Alho</h4>
+                <p>Porção</p>
+                <span class="preco">R$ 18,00</span>
+            </div>
+        </div>
+
+        <div class="card-item-11">
+            <img class="foto-acompanhamentos" src="Bolinhos_de_massas.jfif" alt="Batata Frita" width="280" height="200">
+            <div class="card-info">
+                <h4>Bolinhos de Massas</h4>
+                <p>Porção</p>
+                <span class="preco">R$ 25,00</span>
+            </div>
+        </div>
+         <div class="card-item-11">
+            <img class="foto-acompanhamentos" src="Asinhas_de_frango.jfif" alt="Batata Frita" width="280" height="200">
+            <div class="card-info">
+                <h4>Asinhas de frango</h4>
+                <p>Porção</p>
+                <span class="preco">R$ 14,00</span>
+            </div>
+         </div>
+
+        <div class="card-item-12">
+            <img class="foto-acompanhamentos" src="salada.webp" alt="Salada Verde" width="280" height="200">
+            <div class="card-info">
+                <h4>Salada Verde</h4>
+                <p>Porção</p>
+                <span class="preco">R$ 8,00</span>
+            </div>
+        </div>
+    </div>
+</section>
+</nav>
+
+<footer>
+        <p><b>Telefone:</b>(71) 9 9292-5716</p>
+        <p><b>Email:</b> pizzariaunijorge42@gmail.com</p>
+        <p><b>Localização:</b> Av. Luís Viana Filho, 6631 - Paralela </p>
+</footer>
+</body>
+
+<script src="script.js"></script>
+</html>

@@ -1,0 +1,212 @@
+body{
+    margin: 0px 90px;
+    font-family: arial;
+    background-color: #ffffff;
+    color: rgb(255, 255, 255); 
+}
+
+/*Cabeçalho da página*/
+header {
+    background-image: url(almende-img.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+h1{
+    height: 190px;
+    color: rgb(255, 255, 255);
+    padding: 40px;
+    font-weight: bold;
+    font-size: 60%;
+    text-align: center;
+    font-size: 50px;
+} 
+.navbar{
+    background: rgb(206, 30, 30);
+    border-radius: 30px;
+    font-size: 25px;
+    margin: 10px 100px;
+}
+.navbar a:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgb(219, 78, 78);
+    border-radius: 25px;
+}
+.nav-link{
+    color: white;
+    font-weight: bold;
+}
+
+/*Início*/
+
+.introdução{
+    background-color: rgb(206, 30, 30);
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 50px 80px;
+    border-radius: 25px;
+    padding: 40px;
+}
+.nossa-história{
+    text-align: center;
+    padding: 20px;
+    margin: 0px 80px;
+}
+
+.img-2{
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    size: 400px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+.S2010{
+    text-align: center;
+}
+
+/*Cardápio*/
+
+.grid-columns-1{
+    display: grid;
+    grid-template-columns: repeat(6, 2fr) ;
+    gap: 10px;
+    overflow-x: auto;
+    border-radius: 5px;
+    
+}
+.card-item-1, .card-item-2, .card-item-3, .card-item-4, 
+.card-item-5, .card-item-6, .card-item-7, .card-item-8, 
+.card-item-9, .card-item-10, .card-item-11, .card-item-12{
+    background-color: rgb(206, 30, 30);
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+    width: 300px; 
+    height: 380px; 
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-item-1:hover, .card-item-2:hover, .card-item-3:hover, .card-item-4:hover,
+.card-item-5:hover, .card-item-6:hover, .card-item-7:hover, .card-item-8:hover,
+.card-item-9:hover, .card-item-10:hover, .card-item-11:hover, .card-item-12:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-item-1:hover, .card-item-2:hover, .card-item-3:hover, .card-item-4:hover, .card-item-5:hover, .card-item-6:hover, .card-item-7:hover, .card-item-8:hover, .card-item-9:hover, .card-item-10:hover, .card-item-11:hover, .card-item-12:hover{
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card-info{
+    padding: 10px;
+    
+}
+.foto-pizzas,.foto-bebidas,.foto-sobremesas,.foto-acompanhamentos {
+    border-radius: 10px;
+    border-radius: 10px;
+    width: 100%; 
+    
+}
+
+.grid-columns-2{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) ;
+    gap: 10px;
+    overflow: auto;
+    
+}
+.grid-columns-3{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) ;
+    gap: 10px;
+    overflow: auto;
+}
+.grid-columns-4{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr) ;
+    gap: 10px;
+    overflow: auto;
+}
+.preco, h4{
+    font-size: 25px;
+    font-weight: bold;
+}
+h3 {
+    color:#751e18;
+    font-weight: bold;
+}
+
+.cardapio-pizza, .cardapio-bebida, .cardapio-sobremesa, .cardapio-acompanhamento{
+    padding-bottom: 50px;
+}
+
+/*rodapé*/
+footer{
+    background-color: rgb(155, 40, 40);
+    display: flex;
+    padding: 40px;
+    width: 100%;
+    gap: 20px;
+    font-size: 20px;
+    justify-content: center;
+}
+html{
+    background-color: rgb(206, 30, 30);
+}
+p{
+   color: rgb(250, 191, 191); 
+}
+.conteudo-principal{
+    margin:100px ;
+}
+
+.formulário {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 60px 0;
+}
+
+#cadastro {
+    background-color: rgb(206, 30, 30);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+#cadastro h2 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+#cadastro input {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+#cadastro button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: white;
+    color: rgb(206, 30, 30);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#cadastro button:hover {
+    background-color: rgb(240, 240, 240);
+}
